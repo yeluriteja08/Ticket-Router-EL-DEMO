@@ -102,6 +102,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/${{ github.repository_owner }}/ticket-router-el-demo:latest
+            ghcr.io/${{ github.repository_owner }}/ticket-router-el-demo:${{ github.sha }}
 
