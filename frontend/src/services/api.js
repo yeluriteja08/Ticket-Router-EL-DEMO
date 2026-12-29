@@ -1,8 +1,8 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "https://ticket-router-jwc1.onrender.com",
-  timeout: 30000,
+  baseURL: "/",
+  timeout: 15000,
   headers: {
     "Content-Type": "application/json",
   },
@@ -28,9 +28,9 @@ export const getTickets = async (params = {}) => {
   return response.data;
 };
 
+export default api;
+
 export const createTicket = async (ticket) => {
   const response = await api.post("/api/tickets", ticket);
   return response.data;
 };
-
-export default api;
